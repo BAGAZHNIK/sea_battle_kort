@@ -74,11 +74,6 @@ void MainWindow::selectWinningLabel()
 void MainWindow::updateLCDValue(int value)
 {
     ui->lcd_try_counter->display(value);
-
-
-    // Или альтернативные способы:
-    // ui->lcdNumber->setProperty("value", value);
-    // ui->lcdNumber->setValue(value);
 }
 
 void MainWindow::onButtonbtn_checkClicked()
@@ -110,7 +105,7 @@ void MainWindow::onButtonbtn_checkClicked()
 
 
 void MainWindow::onButtonbtn_resetClicked(){
-void selectWinningLabel();
+void resetGame();
 }
 
 
@@ -308,7 +303,7 @@ void MainWindow::onButton4Clicked()
 
 void MainWindow::showWinMessage()
 {
-    gameActive = false;
+   // gameActive = false;
 
     // Заменяем текст на всех label на "Win"
     for (QLabel* label : gridLabels) {
